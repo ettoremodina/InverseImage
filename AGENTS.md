@@ -13,7 +13,7 @@
 
 ### Skills and memory
 
-- Base skills (`html-output-viewer`, `code-flow-explorer`) are installed once for every project. This project also links: `paper-summarizer-visual`. Change the set from AgentWorkflow with `scripts/project.ps1 -Action Link`.
+- Base skills (`html-output-viewer`, `code-flow-explorer`, `hub-app`, `controllo-pc`, `standard-app`) are installed once for every project. This project also links: none. Change the set from AgentWorkflow with `scripts/project.ps1 -Action Link`.
 - Project-owned skills live in `.agents/skills/` and are committed. Linked skills are shared with other projects: for a project-specific variant, create a new skill with a different name instead of editing the shared one.
 - Project memory starts at `.agents/memory/local/INDEX.md`; open only relevant entries. Never store secrets or personal data in this repository.
 <!-- agent-workflow:end -->
